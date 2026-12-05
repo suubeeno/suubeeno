@@ -29,7 +29,7 @@
       <h4>🥁 <a href="https://github.com/suubeeno/ssaplash-imu-air-drum">SSAPLASH</a> · IMU 에어드럼</h4>
       IMU 센서 스틱으로 허공을 치면 드럼 소리가 나는 웹 서비스<br/>
       6인 팀 · 8주 · <b>담당: 스틱 · 페달 · 동글 하드웨어와 펌웨어 전체</b><br/>
-      🏆 <b>최우수 프로젝트 · 전시 발표 전국 1등</b><br/><br/>
+      🏆 <b>최우수 프로젝트 · 전국 전시 발표 최우수</b><br/><br/>
       <code>nRF52840</code> <code>Arduino(C/C++)</code> <code>IMU</code> <code>BLE</code>
     </td>
   </tr>
@@ -123,7 +123,7 @@
 
 | | |
 |:--|:--|
-| **최우수 프로젝트 · 전시 발표 전국 1등** | SSAPLASH · SSAFY 자율 프로젝트 · 2026.11 |
+| **최우수 프로젝트 · 전국 전시 발표 최우수** | SSAPLASH · SSAFY 자율 프로젝트 · 2026.11 |
 | **우수 프로젝트 · FLY ASIA 2026 전시** | ROOKIE · SSAFY 특화 프로젝트 · 2026.10 |
 | **최우수 프로젝트** | 긴급차량 회피 군집 RC카 · SSAFY |
 
@@ -135,9 +135,3 @@
 |:--|:--|
 | **SSAFY 15기** 임베디드 트랙 | `2026.01 –` |
 | **한화비전 VEDA** (Vision's Edge Device Academy) | `2025.03 – 2025.08` |
-
-<br/>
-
-<p align="center">
-  <img width="100%" src="https://streak-stats.demolab.com?user=suubeeno&hide_border=true&card_width=900&background=0D1311&ring=5EEAD4&fire=5EEAD4&currStreakNum=F2F7F5&sideNums=F2F7F5&currStreakLabel=5EEAD4&sideLabels=8FB3A6&dates=6E8F84&stroke=2C5A4A" />
-</p>
