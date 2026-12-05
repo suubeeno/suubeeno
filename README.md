@@ -29,7 +29,7 @@
       <h4>🥁 <a href="https://github.com/suubeeno/ssaplash-imu-air-drum">SSAPLASH</a> · IMU 에어드럼</h4>
       IMU 센서 스틱으로 허공을 치면 드럼 소리가 나는 웹 서비스<br/>
       6인 팀 · 8주 · <b>담당: 스틱 · 페달 · 동글 하드웨어와 펌웨어 전체</b><br/>
-      🏆 <b>반 1등 · 전시 발표 전국 1등</b><br/><br/>
+      🏆 <b>최우수상 · 전시 발표 전국 1등</b><br/><br/>
       <code>nRF52840</code> <code>Arduino(C/C++)</code> <code>IMU</code> <code>BLE</code>
     </td>
   </tr>
@@ -123,8 +123,8 @@
 
 | | |
 |:--|:--|
-| **SSAFY 자율 프로젝트 반 1등 · 전시 발표 전국 1등** | SSAPLASH · 2026.11 |
-| **SSAFY 특화 프로젝트 우수 프로젝트 · FLY ASIA 2026 전시** | ROOKIE · 2026.10 |
+| **SSAFY 자율 프로젝트 최우수상 · 전시 발표 전국 1등** | SSAPLASH · 2026.11 |
+| **SSAFY 특화 프로젝트 우수상 · FLY ASIA 2026 전시** | ROOKIE · 2026.10 |
 | **SSAFY 프로젝트 최우수상** | 긴급차량 회피 군집 RC카 |
 
 <br/>
