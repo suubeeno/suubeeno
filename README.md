@@ -29,7 +29,7 @@
       <h4>🥁 <a href="https://github.com/suubeeno/ssaplash-imu-air-drum">SSAPLASH</a> · IMU 에어드럼</h4>
       IMU 센서 스틱으로 허공을 치면 드럼 소리가 나는 웹 서비스<br/>
       6인 팀 · 8주 · <b>담당: 스틱 · 페달 · 동글 하드웨어와 펌웨어 전체</b><br/>
-      🏆 <b>최우수상 · 전시 발표 전국 1등</b><br/><br/>
+      🏆 <b>최우수 프로젝트 · 전시 발표 전국 1등</b><br/><br/>
       <code>nRF52840</code> <code>Arduino(C/C++)</code> <code>IMU</code> <code>BLE</code>
     </td>
   </tr>
@@ -64,7 +64,7 @@
 <br/>
 
 #### 🚑 긴급차량 회피 군집 RC카 · SSAFY
-4인 팀 · 4주 · **담당: STM32 차량 펌웨어 · CAN · 회피 판단 AI** · 🏆 **최우수상**
+4인 팀 · 4주 · **담당: STM32 차량 펌웨어 · CAN · 회피 판단 AI** · 🏆 **최우수 프로젝트**
 - STM32 FreeRTOS 4-태스크 펌웨어와 RPi4 ↔ STM32 CAN 프로토콜 설계
 - CAN 시작 후 태스크가 멈추던 문제: 스케줄러 시작 전에 CAN을 켜서 HAL tick 기반 타임아웃이 끝나지 않던 것 → 초기화 순서를 바꿔 해결
 - 사이렌 FFT와 YOLO 비전 결과를 합쳐 회피 여부를 정하는 판단 로직 구현
@@ -123,9 +123,9 @@
 
 | | |
 |:--|:--|
-| **SSAFY 자율 프로젝트 최우수상 · 전시 발표 전국 1등** | SSAPLASH · 2026.11 |
-| **SSAFY 특화 프로젝트 우수상 · FLY ASIA 2026 전시** | ROOKIE · 2026.10 |
-| **SSAFY 프로젝트 최우수상** | 긴급차량 회피 군집 RC카 |
+| **SSAFY 자율 프로젝트 최우수 프로젝트 · 전시 발표 전국 1등** | SSAPLASH · 2026.11 |
+| **SSAFY 특화 프로젝트 우수 프로젝트 · FLY ASIA 2026 전시** | ROOKIE · 2026.10 |
+| **SSAFY 프로젝트 최우수 프로젝트** | 긴급차량 회피 군집 RC카 |
 
 <br/>
 
