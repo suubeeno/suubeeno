@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="조수빈 Subin Cho — 납땜부터 ROS2까지 직접 만드는 임베디드 개발자">
+<defs>
+  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+    <circle cx="2" cy="2" r="1" fill="#1E2A26"/>
+  </pattern>
+  <linearGradient id="fade" x1="0" x2="1"><stop offset="0" stop-color="#0D1311"/><stop offset=".55" stop-color="#0D1311" stop-opacity=".2"/><stop offset="1" stop-color="#0D1311" stop-opacity="0"/></linearGradient>
+  <clipPath id="c"><rect width="1200" height="340" rx="20"/></clipPath>
+</defs>
+<style>
+  .k{font-family:'Pretendard','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',-apple-system,'Segoe UI',sans-serif}
+  .m{font-family:'JetBrains Mono','Fira Code',Consolas,monospace}
+  .tr{fill:none;stroke:#2C5A4A;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+  .p{fill:none;stroke:#5EEAD4;stroke-width:3;stroke-linecap:round;stroke-dasharray:18 400;animation:flow 3.2s linear infinite}
+  .p2{animation-delay:.8s}.p3{animation-delay:1.6s}.p4{animation-delay:2.4s}
+  @keyframes flow{from{stroke-dashoffset:418}to{stroke-dashoffset:0}}
+  .led{animation:blink 1.6s ease-in-out infinite}
+  @keyframes blink{0%,100%{opacity:1}50%{opacity:.2}}
+  .cur{animation:blink 1s steps(1) infinite}
+  .in{animation:in .9s cubic-bezier(.2,.7,.2,1) both}
+  .d1{animation-delay:.15s}.d2{animation-delay:.3s}.d3{animation-delay:.45s}
+  @keyframes in{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+</style>
+<g clip-path="url(#c)">
+  <rect width="1200" height="340" fill="#0D1311"/>
+  <rect width="1200" height="340" fill="url(#grid)"/>
+
+  <!-- traces: sensors -> MCU -> ROS2 -->
+  <g transform="translate(0,0)">
+    <path class="tr" d="M640 70 H720 L750 100 H820"/>
+    <path class="tr" d="M640 140 H820"/>
+    <path class="tr" d="M640 210 H820"/>
+    <path class="tr" d="M640 280 H720 L750 250 H820"/>
+    <path class="tr" d="M940 170 H1010 L1030 150 H1060"/>
+    <path class="tr" d="M940 200 H1010 L1030 220 H1060"/>
+    <path class="p" d="M640 70 H720 L750 100 H820"/>
+    <path class="p p2" d="M640 140 H820"/>
+    <path class="p p3" d="M640 210 H820"/>
+    <path class="p p4" d="M640 280 H720 L750 250 H820"/>
+    <path class="p p2" d="M940 170 H1010 L1030 150 H1060"/>
+    <path class="p p4" d="M940 200 H1010 L1030 220 H1060"/>
+  </g>
+
+  <!-- sensor pads -->
+  <g class="m" font-size="13" fill="#8FB3A6">
+    <g><rect x="556" y="56" width="84" height="28" rx="6" fill="#13201C" stroke="#2C5A4A"/><text x="598" y="75" text-anchor="middle">IMU</text></g>
+    <g><rect x="556" y="126" width="84" height="28" rx="6" fill="#13201C" stroke="#2C5A4A"/><text x="598" y="145" text-anchor="middle">LiDAR</text></g>
+    <g><rect x="556" y="196" width="84" height="28" rx="6" fill="#13201C" stroke="#2C5A4A"/><text x="598" y="215" text-anchor="middle">Camera</text></g>
+    <g><rect x="556" y="266" width="84" height="28" rx="6" fill="#13201C" stroke="#2C5A4A"/><text x="598" y="285" text-anchor="middle">Encoder</text></g>
+  </g>
+
+  <!-- MCU chip -->
+  <g>
+    <g fill="#B7894A">
+      <rect x="836" y="80" width="6" height="14"/><rect x="856" y="80" width="6" height="14"/><rect x="876" y="80" width="6" height="14"/><rect x="896" y="80" width="6" height="14"/><rect x="916" y="80" width="6" height="14"/>
+      <rect x="836" y="276" width="6" height="14"/><rect x="856" y="276" width="6" height="14"/><rect x="876" y="276" width="6" height="14"/><rect x="896" y="276" width="6" height="14"/><rect x="916" y="276" width="6" height="14"/>
+    </g>
+    <rect x="820" y="94" width="120" height="182" rx="10" fill="#151C1A" stroke="#3C6F5D" stroke-width="2"/>
+    <circle cx="836" cy="110" r="4" fill="#2C5A4A"/>
+    <text x="880" y="170" class="m" font-size="15" fill="#E6F2EE" text-anchor="middle" font-weight="700">MCU</text>
+    <text x="880" y="192" class="m" font-size="11" fill="#6E8F84" text-anchor="middle">FreeRTOS</text>
+    <circle cx="880" cy="230" r="5" fill="#5EEAD4" class="led"/>
+  </g>
+
+  <!-- ROS2 node -->
+  <g>
+    <rect x="1060" y="128" width="112" height="114" rx="12" fill="#13201C" stroke="#3C6F5D" stroke-width="2"/>
+    <g fill="#5EEAD4"><circle cx="1096" cy="166" r="6"/><circle cx="1116" cy="166" r="6"/><circle cx="1136" cy="166" r="6"/>
+    <circle cx="1096" cy="186" r="6" opacity=".55"/><circle cx="1116" cy="186" r="6"/><circle cx="1136" cy="186" r="6" opacity=".55"/></g>
+    <text x="1116" y="222" class="m" font-size="14" fill="#E6F2EE" text-anchor="middle" font-weight="700">ROS 2</text>
+  </g>
+
+  <rect width="760" height="340" fill="url(#fade)"/>
+
+  <!-- text -->
+  <g class="k">
+    <text x="64" y="92" class="m in" font-size="15" fill="#5EEAD4" letter-spacing="2">EMBEDDED · ROBOTICS · FIRMWARE</text>
+    <text x="64" y="168" class="in d1" font-size="64" font-weight="800" fill="#F2F7F5">조수빈</text>
+    <text x="270" y="168" class="m in d1" font-size="28" fill="#7FA597">Subin Cho</text>
+    <text x="64" y="222" class="in d2" font-size="22" font-weight="600" fill="#DCE7E3">납땜부터 ROS2까지 직접 만드는 임베디드 개발자</text>
+    <text x="64" y="270" class="m in d3" font-size="16" fill="#7FA597">$ hardware --to software_structure<tspan class="cur" fill="#5EEAD4">▌</tspan></text>
+  </g>
+</g>
+</svg>
